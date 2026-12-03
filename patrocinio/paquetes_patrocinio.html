@@ -8,7 +8,7 @@
 body{font-family:Inter,'DejaVu Sans',sans-serif;color:var(--ink);margin:0;font-size:10.2pt;line-height:1.42}
 h1{font-size:25pt;letter-spacing:1.5px;margin:0}
 .event{font-size:12.5pt;color:var(--mute);margin:4px 0 14px;font-weight:600}
-.intro{margin:0 0 14px;max-width:6.6in}
+.intro{margin:0 0 18px;max-width:6.6in}
 .loc{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin-bottom:18px}
 .loc div{border:1px solid var(--line);border-radius:6px;padding:7px 9px}
 .loc b{display:block;font-size:10pt;letter-spacing:.5px}
@@ -29,7 +29,7 @@ li{margin-bottom:2px}
 .bronce{--c:var(--bronce)}.plata{--c:var(--plata)}.oro{--c:var(--oro)}.diamante{--c:var(--diamante)}
 .pb{break-before:page}
 h2.sec{font-size:15pt;margin:0 0 10px;letter-spacing:.5px}
-table{width:100%;border-collapse:collapse;font-size:9pt;margin-bottom:16px}
+table{break-inside:avoid;width:100%;border-collapse:collapse;font-size:9pt;margin-bottom:16px}
 th,td{padding:5px 8px;border-bottom:1px solid var(--line);text-align:center;vertical-align:middle}
 th:first-child,td:first-child{text-align:left;color:var(--mute);font-weight:600}
 thead th{font-size:10pt;border-bottom:2px solid var(--ink)}
@@ -47,12 +47,6 @@ tr.tot td{font-weight:800;color:var(--ink);border-bottom:2px solid var(--ink)}
 <div class="event">Concierto de La Adictiva · Feria Departamental de Petén</div>
 <p class="intro">Cuatro niveles de participación para que su marca acompañe el concierto principal de la feria, desde la presencia en la campaña hasta la máxima exposición con exclusividad en su giro comercial. Todos los paquetes incluyen entradas al evento, y los niveles superiores incluyen mesas completas en las localidades ULTRA y VIP.</p>
 
-<div class="loc">
-  <div><b>ULTRA <span class="p">Q1,210</span></b><span>Mesas para 10 personas, frente al escenario</span></div>
-  <div><b>VIP <span class="p">Q770</span></b><span>Mesas para 10 personas</span></div>
-  <div><b>PREFERENCIA <span class="p">Q440</span></b><span>Entrada individual</span></div>
-  <div><b>GENERAL <span class="p">Q220</span></b><span>Entrada individual</span></div>
-</div>
 
 <section class="pkg bronce">
   <header><h2>1. BRONCE</h2><div class="price">Q40,000</div></header>
@@ -66,7 +60,6 @@ tr.tot td{font-weight:800;color:var(--ink);border-bottom:2px solid var(--ink)}
     <div><h3>Entradas</h3><ul>
       <li>10 entradas General.</li></ul></div>
   </div>
-  <div class="val">Valor de las entradas incluidas: <b>Q2,200</b></div>
 </section>
 
 <section class="pkg plata">
@@ -83,7 +76,6 @@ tr.tot td{font-weight:800;color:var(--ink);border-bottom:2px solid var(--ink)}
       <li>1 mesa VIP completa (10 personas).</li>
       <li>10 entradas General.</li></ul></div>
   </div>
-  <div class="val">Valor de las entradas incluidas: <b>Q9,900</b></div>
 </section>
 
 <section class="pkg oro">
@@ -100,7 +92,6 @@ tr.tot td{font-weight:800;color:var(--ink);border-bottom:2px solid var(--ink)}
       <li>1 mesa ULTRA completa (10 personas), identificada con la marca.</li>
       <li>15 entradas General.</li></ul></div>
   </div>
-  <div class="val">Valor de las entradas incluidas: <b>Q15,400</b></div>
 </section>
 
 <section class="pkg diamante">
@@ -118,10 +109,9 @@ tr.tot td{font-weight:800;color:var(--ink);border-bottom:2px solid var(--ink)}
       <li>2 mesas ULTRA completas (20 personas), identificadas con la marca.</li>
       <li>20 entradas General.</li></ul></div>
   </div>
-  <div class="val">Valor de las entradas incluidas: <b>Q28,600</b></div>
 </section>
 
-<div class="pb"></div>
+<div style="height:14px"></div>
 <h2 class="sec">Comparativo de paquetes</h2>
 <table>
 <thead><tr><th></th>
@@ -143,8 +133,7 @@ tr.tot td{font-weight:800;color:var(--ink);border-bottom:2px solid var(--ink)}
 <tr><td>Mesas VIP (10 personas c/u)</td><td class="na">—</td><td>1</td><td class="na">—</td><td class="na">—</td></tr>
 <tr><td>Mesa identificada con la marca</td><td class="na">—</td><td class="na">—</td><td>✓</td><td>✓</td></tr>
 <tr><td>Entradas General</td><td>10</td><td>10</td><td>15</td><td>20</td></tr>
-<tr><td>Total de personas</td><td>10</td><td>20</td><td>25</td><td>40</td></tr>
-<tr class="tot"><td>Valor de las entradas incluidas</td><td>Q2,200</td><td>Q9,900</td><td>Q15,400</td><td>Q28,600</td></tr>
+<tr class="tot"><td>Total de personas</td><td>10</td><td>20</td><td>25</td><td>40</td></tr>
 </tbody></table>
 
 
